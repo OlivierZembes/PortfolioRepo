@@ -7,33 +7,34 @@
     "email": "zembesserval@gmail.com"
   },
   "skills": [
-    { "name": "HTML & CSS", "level": 95 },
-    { "name": "JavaScript", "level": 82 },
-    { "name": "Python", "level": 78 },
-    { "name": "Ansible", "level": 75 },
-    { "name": "Jinja2", "level": 70 }
+    { "name": "Windows, support et réseaux (20 ans)", "level": 95, "label": "Maîtrisé" },
+    { "name": "SSH et accès distant", "level": 70, "label": "En pratique" },
+    { "name": "Linux Ubuntu (Bash, droits, systemd)", "level": 65, "label": "En pratique" },
+    { "name": "Ansible et Jinja2", "level": 55, "label": "En pratique" },
+    { "name": "Git et GitHub", "level": 40, "label": "En apprentissage" },
+    { "name": "Python", "level": 35, "label": "En apprentissage" }
   ],
   "projects": [
     {
-      "title": "Site vitrine futuriste",
-      "description": "Un site responsive au design néon, pensé pour présenter une marque ou une activité créative.",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "symbol": "WEB",
-      "link": "https://github.com/"
+      "title": "Déploiement de services avec Ansible",
+      "description": "Installation, démarrage et vérification de services sur deux serveurs Ubuntu, pilotés par des variables propres à chaque hôte. Déploiement idempotent avec rapport Jinja2.",
+      "technologies": ["Ansible", "Jinja2", "Ubuntu"],
+      "symbol": "ANS",
+      "link": "https://github.com/Spysoft2326"
     },
-    {
-      "title": "Dashboard système",
-      "description": "Une interface de supervision synthétique pour visualiser des informations et indicateurs système.",
-      "technologies": ["HTML", "CSS", "UI"],
-      "symbol": "SYS",
-      "link": "https://github.com/"
+   {
+      "title": "Supervision web automatisée",
+      "description": "Un troisième serveur teste les deux autres (ping et HTTP) par tâche planifiée et publie leur état sur une page web.",
+      "technologies": ["Bash", "cron", "Nginx"],
+      "symbol": "SUP",
+      "link": "https://github.com/Spysoft2326"
     },
-    {
-      "title": "Générateur Ansible",
-      "description": "Un projet d'automatisation qui utilise Python et Jinja2 pour générer des playbooks Ansible à partir de données.",
-      "technologies": ["Python", "Ansible", "Jinja2"],
-      "symbol": "AUT",
-      "link": "https://github.com/"
+     {
+      "title": "Administration distante par SSH",
+      "description": "Mise en place d'un client et d'un serveur Linux : authentification par clé, raccourcis de connexion et transferts de fichiers.",
+      "technologies": ["SSH", "SCP", "VirtualBox"],
+      "symbol": "SSH",
+      "link": "https://github.com/Spysoft2326"
     }
   ]
 }
