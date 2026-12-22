@@ -90,6 +90,13 @@
       </div>
       <a class="button button-primary" id="email-link" href="mailto:contact@example.com">Envoyer un message <span>↗</span></a>
     </section>
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="d06a9602-e4c0-45fb-8d92-d9b714ca7a27">
+      <input type="text" name="name" required>
+      <input type="email" name="email" required>
+      <textarea name="message" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
   </main>
 
   <footer>
