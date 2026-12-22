@@ -20,21 +20,21 @@
       "description": "Installation, démarrage et vérification de services sur deux serveurs Ubuntu, pilotés par des variables propres à chaque hôte. Déploiement idempotent avec rapport Jinja2.",
       "technologies": ["Ansible", "Jinja2", "Ubuntu"],
       "symbol": "ANS",
-      "link": "https://github.com/Spysoft2326"
+      "link": "https://github.com/Emerging_DevOps"
     },
    {
       "title": "Supervision web automatisée",
       "description": "Un troisième serveur teste les deux autres (ping et HTTP) par tâche planifiée et publie leur état sur une page web.",
       "technologies": ["Bash", "cron", "Nginx"],
       "symbol": "SUP",
-      "link": "https://github.com/Spysoft2326"
+      "link": "https://github.com/Emerging_DevOps"
     },
      {
       "title": "Administration distante par SSH",
       "description": "Mise en place d'un client et d'un serveur Linux : authentification par clé, raccourcis de connexion et transferts de fichiers.",
       "technologies": ["SSH", "SCP", "VirtualBox"],
       "symbol": "SSH",
-      "link": "https://github.com/Spysoft2326"
+      "link": "https://github.com/Emerging_DevOps"
     }
   ]
 }
