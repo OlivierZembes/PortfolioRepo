@@ -166,3 +166,22 @@ body::before, .background-grid, .project-image::before { display:none; }
 .sms-block p { display: flex; align-items: center; gap: 14px; width: min(680px, 100%); margin: 0; color: var(--muted); font-size: 13px; }
 .sms-block p::before, .sms-block p::after { content: ""; flex: 1; height: 1px; background: var(--border); }
 @media (max-width: 600px) { .contact-form { grid-template-columns: 1fr; } }
+/* Animations */
+@keyframes tourner { to { rotate: 360deg; } }
+@keyframes flotter { 50% { translate: 0 -10px; } }
+@keyframes apparaitre { from { opacity: 0; translate: 0 20px; } }
+
+.orbit-one { animation: tourner 18s linear infinite; }
+.orbit-two { animation: tourner 25s linear infinite reverse; }
+.orbit-three { animation: tourner 60s linear infinite; }
+
+.floating-tag { animation: flotter 4s ease-in-out infinite; }
+.tag-bottom { animation-delay: -2s; }
+
+.hero > div:not(.hero-visual) { animation: apparaitre .8s ease-out both; }
+
+.project-card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0, 82, 147, .18); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
