@@ -1,9 +1,9 @@
 {
-  "profile": {
+  "profile":{
     "name": "Olivier ZEMBES",
-    "intro": "Technicien systèmes et réseaux avec 20 ans d'expérience (administration, maintenance, support N1/N2). En formation Administrateur Système DevOps (RNCP niveau 6), je recherche un stage du 1er février au 26 mars 2027.",  
-    "about": "J'aime transformer des idées en expériences web modernes, accessibles et efficaces. Je m'intéresse aussi à l'automatisation, à l'administration des systèmes et à la création d'outils qui simplifient le quotidien.",
-    "contactText": "Une idée, une collaboration ou un projet à construire ? Contacte-moi et donnons vie à ton prochain projet.",
+    "intro": "Technicien systèmes et réseaux avec 20 ans d'expérience (administration, maintenance, support N1/N2). En formation Administrateur Système DevOps (RNCP niveau 6), je recherche un stage du 1er février au 26 mars 2027.",
+    "about": "Après 20 ans à administrer et dépanner des systèmes et des réseaux, je me forme au DevOps pour automatiser ce que je faisais à la main : Linux, SSH, Ansible et supervision. J'aime comprendre avant d'exécuter, documenter et transmettre.",
+    "contactText": "Vous proposez un stage ou souhaitez échanger sur mon parcours ? Écrivez-moi.",
     "email": "zembesserval@gmail.com"
   },
   "skills": [
