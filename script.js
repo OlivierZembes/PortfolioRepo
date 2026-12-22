@@ -20,7 +20,7 @@ async function loadPortfolio() {
     const skillsList = document.getElementById("skills-list");
     skillsList.innerHTML = data.skills.map(skill => `
       <div class="skill-row">
-        <span>${escapeHTML(skill.name)}</span><span>${escapeHTML(skill.label)}%</span>
+        <span>${escapeHTML(skill.name)}</span><span>${escapeHTML(skill.label)}</span>
         <div class="skill-bar"><i style="width:${Math.max(0, Math.min(100, Number(skill.level)))}%"></i></div>
       </div>
     `).join("");
