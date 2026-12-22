@@ -90,15 +90,17 @@
       </div>
       <a class="button button-primary" id="email-link" href="mailto:contact@example.com">Envoyer un message <span>↗</span></a>
     </section>
-       <form class="section contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <form class="section contact-form" action="https://api.web3forms.com/submit" method="POST">
       <input type="hidden" name="access_key" value="d06a9602-e4c0-45fb-8d92-d9b714ca7a27">
       <label>Votre nom<input type="text" name="name" required></label>
       <label>Votre e-mail<input type="email" name="email" required></label>
       <label class="full">Votre message<textarea name="message" rows="5" required></textarea></label>
-      <div class="full actions">
-        <button class="button button-primary" type="submit">Envoyer</button>
-        <a class="button button-primary" href="sms:+33XXXXXXXXX">M'envoyer un SMS</a>
-      </div>
+      <button class="button button-primary" type="submit">Envoyer</button>
+    </form>
+    <div class="section sms-block">
+      <p>ou</p>
+      <a class="button button-ghost" href="sms:+33753906288">M'envoyer un SMS</a>
+    </div>
     </form>
   </main>
 
