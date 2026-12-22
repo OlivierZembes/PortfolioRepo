@@ -124,3 +124,34 @@ footer { width: min(1100px, calc(100% - 40px)); margin: auto; padding: 25px 0 35
   .contact-panel { flex-direction: column; align-items: start; padding: 28px 22px; margin-bottom: 45px; }
   footer { flex-direction: column; align-items: start; }
 }
+/* ===== Thème C : clair professionnel ===== */
+:root { --bg:#f7f9fc; --panel:#fff; --text:#10233a; --muted:#4a5b74; --cyan:#005293; --purple:#2f7fc1; --border:#d5dfec; }
+body::before, .background-grid, .project-image::before { display:none; }
+.site-header { background:rgba(255,255,255,.93); box-shadow:0 6px 24px rgba(16,35,58,.08); }
+.brand-icon, .core-symbol, .project-image .image-code { text-shadow:none; }
+.nav-link:hover, .nav-link.active { color:#005293; background:#e8f0f9; box-shadow:inset 0 0 0 1px #b9d0ea; }
+.availability, .hero-stats strong { color:#10233a; }
+.pulse { background:#1a9e63; box-shadow:none; }
+.gradient-text { background:none; color:#005293; }
+.button-primary { color:#fff; background:#005293; box-shadow:none; }
+.button-ghost { color:#10233a; background:#fff; border-color:#b9c8dc; }
+.core { background:#fff; border-color:#005293; box-shadow:0 12px 34px rgba(0,82,147,.16); }
+.core-caption { color:#4a5b74; }
+.orbit { border-color:#c3d3e8; }
+.orbit-one { border-top-color:#005293; border-bottom-color:#2f7fc1; }
+.orbit-two { border-left-color:#005293; }
+.floating-tag, .floating-tag.tag-bottom { background:#fff; color:#005293; border-color:#b9c8dc; box-shadow:0 4px 14px rgba(16,35,58,.08); }
+.visual-dot, .visual-dot.dot-two, .skill-bar i { box-shadow:none; }
+.about-panel { background:#fff; box-shadow:0 12px 40px rgba(16,35,58,.07); }
+.skill-tags span { color:#005293; background:#eef4fb; border-color:#cfe0f1; }
+.skill-bar { background:#e3eaf4; }
+.project-card { background:#fff; }
+.project-card:hover { border-color:#005293; box-shadow:0 12px 30px rgba(0,82,147,.12); }
+.project-image { background:#e8f0f9; }
+.project-image .image-code { color:#005293; }
+.project-tech span { color:#005293; background:#eef4fb; }
+.contact-panel { background:#005293; border-color:#005293; color:#fff; }
+.contact-panel .section-kicker, .contact-panel .gradient-text { color:#bfdcf7; }
+.contact-panel #contact-text { color:#e6eef8; }
+.contact-panel .button-primary { background:#fff; color:#005293; }
+.footer-brand { color:#10233a; }
