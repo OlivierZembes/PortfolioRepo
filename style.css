@@ -206,3 +206,4 @@ body::before, .background-grid, .project-image::before { display:none; }
 @media (min-width: 900px) {
   .project-grid { grid-template-columns: repeat(2, 1fr); }
 }
+.photo-profil { width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 3px solid var(--cyan); margin-bottom: 16px; }
