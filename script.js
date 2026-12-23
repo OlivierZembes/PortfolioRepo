@@ -61,11 +61,12 @@ function safeURL(value) {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 loadPortfolio();
-// SMS pré-rempli avec le message du formulaire
-document.querySelector(".sms-block a").addEventListener("click", function () {
-  const nom = document.querySelector('.contact-form [name="name"]').value.trim();
-  const message = document.querySelector('.contact-form [name="message"]').value.trim();
-  const texte = [message, nom].filter(Boolean).join(" - ");
-  const numero = this.getAttribute("href").split("?")[0];
-  this.href = numero + "?&body=" + encodeURIComponent(texte);
+// Prévenir par SMS quand le formulaire est envoyé
+document.querySelector(".contact-form").addEventListener("submit", function () {
+  const donnees = new FormData(this);
+  const envoi = new URLSearchParams();
+  for (const champ of ["name", "message", "botcheck"]) {
+    if (donnees.has(champ)) envoi.append(champ, donnees.get(champ));
+  }
+  navigator.sendBeacon("https://sms-vercel-three.vercel.app/api/sms", envoi);
 });
