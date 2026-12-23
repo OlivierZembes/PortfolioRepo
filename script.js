@@ -10,7 +10,6 @@ async function loadPortfolio() {
     document.getElementById("intro").textContent = data.profile.intro;
     document.getElementById("about-description").textContent = data.profile.about;
     document.getElementById("contact-text").textContent = data.profile.contactText;
-    document.getElementById("email-link").href = `mailto:${data.profile.email}`;
     document.getElementById("project-count").textContent = String(data.projects.length).padStart(2, "0");
     document.getElementById("skill-count").textContent = String(data.skills.length).padStart(2, "0");
 

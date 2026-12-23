@@ -211,3 +211,4 @@ body::before, .background-grid, .project-image::before { display:none; }
   .core-photo { width: 82px; height: 82px; }
   .core-caption { letter-spacing: 1px; }
 }
+.brand-icon { font-family: "Ubuntu Mono", Consolas, monospace; letter-spacing: 0; }
