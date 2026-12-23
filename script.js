@@ -61,3 +61,11 @@ function safeURL(value) {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 loadPortfolio();
+// SMS pré-rempli avec le message du formulaire
+document.querySelector(".sms-block a").addEventListener("click", function () {
+  const nom = document.querySelector('.contact-form [name="name"]').value.trim();
+  const message = document.querySelector('.contact-form [name="message"]').value.trim();
+  const texte = [message, nom].filter(Boolean).join(" - ");
+  const numero = this.getAttribute("href").split("?")[0];
+  this.href = numero + "?&body=" + encodeURIComponent(texte);
+});

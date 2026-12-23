@@ -198,3 +198,4 @@ body::before, .background-grid, .project-image::before { display:none; }
 .timeline h3 { margin: 6px 0 2px; font-size: 17px; }
 .timeline p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
 .timeline .lieu { font-style: italic; }
+.projects-section { padding-top: 20px; }
