@@ -27,7 +27,7 @@
       "description": "Un troisième serveur teste les deux autres (ping et HTTP) par tâche planifiée et publie leur état sur une page web.",
       "technologies": ["Bash", "cron", "Nginx"],
       "symbol": "SUP",
-      "link": "https://github.com/OlivierZembes"
+      "link": "https://github.com/OlivierZembes/ansible-services"
     },
      {
       "title": "Administration distante par SSH",
