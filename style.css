@@ -185,3 +185,16 @@ body::before, .background-grid, .project-image::before { display:none; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Parcours */
+.parcours { padding: 20px 0 40px; }
+.parcours-intro { color: var(--muted); font-size: 14px; max-width: 620px; }
+.timeline { list-style: none; margin: 30px 0 0; padding: 0 0 0 26px; border-left: 2px solid var(--border); }
+.timeline li { position: relative; margin-bottom: 18px; padding: 18px 22px; background: var(--panel); border: 1px solid var(--border); border-radius: 14px; transition: .25s; }
+.timeline li::before { content: ""; position: absolute; left: -33px; top: 24px; width: 12px; height: 12px; border-radius: 50%; background: var(--cyan); }
+.timeline li:hover { transform: translateX(6px); }
+.timeline li.actuel { border-color: var(--cyan); }
+.timeline .date { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; color: var(--cyan); }
+.timeline h3 { margin: 6px 0 2px; font-size: 17px; }
+.timeline p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.timeline .lieu { font-style: italic; }
