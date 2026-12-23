@@ -61,12 +61,31 @@ function safeURL(value) {
 
 document.getElementById("year").textContent = new Date().getFullYear();
 loadPortfolio();
-// Prévenir par SMS quand le formulaire est envoyé
-document.querySelector(".contact-form").addEventListener("submit", function () {
-  const donnees = new FormData(this);
+// Choix du visiteur : e-mail (Web3Forms) ou SMS (fonction Vercel)
+document.querySelector(".contact-form").addEventListener("submit", async function (event) {
+  if (this.elements.canal.value !== "sms") return; // e-mail : envoi normal
+  event.preventDefault();
+
+  const bouton = this.querySelector("button");
+  bouton.disabled = true;
+  bouton.textContent = "Envoi...";
+
   const envoi = new URLSearchParams();
-  for (const champ of ["name", "message", "botcheck"]) {
+  const donnees = new FormData(this);
+  for (const champ of ["name", "email", "message", "botcheck"]) {
     if (donnees.has(champ)) envoi.append(champ, donnees.get(champ));
   }
-  navigator.sendBeacon("https://sms-vercel-three.vercel.app/api/sms", envoi);
+
+  try {
+    const reponse = await fetch("https://sms-vercel-three.vercel.app/api/sms", {
+      method: "POST",
+      body: envoi,
+      signal: AbortSignal.timeout(8000),
+    });
+    if (!reponse.ok) throw new Error(reponse.status);
+    bouton.textContent = "SMS transmis ✓";
+  } catch (erreur) {
+    alert("Le SMS n'a pas pu partir : votre message est envoyé par e-mail.");
+    this.submit(); // Web3Forms prend le relais
+  }
 });

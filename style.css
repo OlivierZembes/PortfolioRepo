@@ -199,3 +199,7 @@ body::before, .background-grid, .project-image::before { display:none; }
 .timeline p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
 .timeline .lieu { font-style: italic; }
 .projects-section { padding-top: 20px; }
+.contact-form .canal { border: 0; padding: 0; margin: 0; display: flex; gap: 20px; align-items: center; justify-content: center; }
+.contact-form .canal legend { float: left; margin-right: 8px; font-size: 13px; font-weight: 600; color: var(--text); }
+.contact-form .canal label { flex-direction: row; align-items: center; }
+.contact-form .canal input { width: auto; }
