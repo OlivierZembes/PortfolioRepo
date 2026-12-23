@@ -35,6 +35,13 @@
       "technologies": ["SSH", "SCP", "VirtualBox"],
       "symbol": "SSH",
       "link": "https://github.com/OlivierZembes"
+    },
+     {
+      "title": "Formulaire avec alerte SMS",
+      "description": "Une fonction serverless protège les secrets et envoie l'alerte. Si le SMS échoue, le message repart automatiquement par e-mail.",
+      "technologies": ["JavaScript", "Vercel", "API REST"],
+      "symbol": "SMS",
+      "link": "https://github.com/OlivierZembes/PortfolioRepo"
     }
   ]
 }
